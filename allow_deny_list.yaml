@@ -1,0 +1,11 @@
+# Specific commands the agent may run (matched on the first token, e.g. "ls").
+ALLOW:
+  - ls
+  - cat
+  - grep
+
+# Specific commands the agent may never run.
+DENY:
+  - sudo
+  - rm
+  - curl
